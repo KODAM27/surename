@@ -2,9 +2,9 @@
 
 **Hackathon:** Aevum Builder Challenge #1 (DoraHacks / QDay)
 **Team:** @kodam27, solo
-**Status of this draft:** prepared 8 Dec 2026, evening — ready for review, NOT yet
-submitted. Placeholders marked `[TODO]` are the only missing pieces: public repo URL,
-live demo URL, and video URL. Everything else below is verified fact as of 8 Dec 2026.
+**Status of this draft:** filled 9 Dec 2026 ~21:15 WIB — repo + video URLs in place;
+live demo intentionally not hosted (Vercel skipped by team decision 9 Dec 2026).
+Ready to submit. Everything else below is verified fact as of 8 Dec 2026.
 **Submission deadline:** Friday 11 Dec 2026, 15:00 WIB (internal target: before 12:00 WIB).
 **CANONICAL:** this file is the single canonical submission text (reconciled 9 Dec
 2026 ~00:00 WIB). The goal-files draft
@@ -137,7 +137,9 @@ make deal TO=<payee> AMOUNT=100
 pnpm dev                  # http://localhost:3000
 ```
 
-Live demo URL: `[TODO — Vercel deploy pending user decision on hosting]`.
+Live demo URL: not hosted — Vercel skipped by team decision on 9 Dec 2026; the demo
+runs on a local fork (see 'How to run it' above) and the live contracts are linked
+in 'Live deployment' above.
 
 ## Honest limitations (stated as-is, not hidden)
 
@@ -154,10 +156,9 @@ Live demo URL: `[TODO — Vercel deploy pending user decision on hosting]`.
   tUSD8 token, so the demo flow is proven against the real token — only the
   recorded demo itself runs on the fork. If real tUSD8 arrives before 11 Dec,
   the video will be re-recorded against testnet.
-- **Live web deploy is pending** (hosting decision + a funded testnet relayer
-  wallet). The contracts are live and the UI is proven 36/36 on the fork; the
-  submission remains valid without a hosted demo, with explorer links as proof
-  of deployment.
+- **Live web deploy skipped** by team decision on 9 Dec 2026 (no hosted demo).
+  The contracts are live and the UI is proven 36/36 on the fork; the submission
+  remains valid without a hosted demo, with explorer links as proof of deployment.
 
 ## Why this matters for agents, not just humans
 
@@ -177,9 +178,11 @@ being tricked into paying an impersonator.
   at funding (`confirmedNameHash`); if the payee is unregistered, the screen
   turns red and funding is blocked; if never claimed before expiry, the payer
   gets a full refund.
-- **Repo:** `[TODO — public GitHub URL, after repo is published]`
-- **Live demo:** `[TODO — web URL, after hosting decision]`
-- **Video:** `[TODO — video URL, after recording on 10 Dec]`
+- **Repo:** https://github.com/KODAM27/surename
+- **Live demo:** Not hosted — demo runs on a local fork (see 'How to run it');
+  live contracts on the explorer (links above).
+- **Video:** https://www.youtube.com/watch?v=w3a5WwPLY98 (recorded 9 Dec 2026, 3:28,
+  Unlisted)
 - **Live contracts:** PayeeRegistry
   https://explorer-test.qday.info/address/0x237d238B032E7be71aC9F76c946d940D944063f4 ·
   SurePay
@@ -188,11 +191,10 @@ being tricked into paying an impersonator.
 
 ## Still pending before submit (11 Dec, target before 12:00 WIB)
 
-- [ ] Public GitHub repo (creation via the user's logged-in browser — the GitHub
-      connector cannot create repos; no remote is configured yet)
-- [ ] Commit the current uncommitted README change + this file
-- [ ] Video pitch & demo recorded (planned 10 Dec, fork + MockUSD8 unless real
-      tUSD8 arrives)
-- [ ] Live demo URL (hosting decision — Vercel — still open; fork demo is the
-      fallback and does not block submission)
-- [ ] Fill the three `[TODO]` URLs above, then submit the BUIDL on DoraHacks
+- [x] Public GitHub repo: https://github.com/KODAM27/surename (808 files pushed
+      9 Dec ~20:30 WIB)
+- [x] Video pitch & demo recorded 9 Dec (3:28, fork + MockUSD8) and uploaded to
+      YouTube (Unlisted): https://www.youtube.com/watch?v=w3a5WwPLY98
+- [x] Live demo URL: skipped by team decision 9 Dec (Vercel not used); fork demo
+      is the documented fallback and does not block submission
+- [x] All `[TODO]` URLs above filled — ready to submit the BUIDL on DoraHacks
